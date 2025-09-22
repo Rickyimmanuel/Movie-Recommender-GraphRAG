@@ -11,11 +11,11 @@ from relik.inference.data.objects import RelikOutput
 from neo4j import GraphDatabase
 
 # === CONFIGURATION ===
-CSV_PATH       = r"C:\Users\manue\Documents\GraphRag\Updated_Synthetic_Dataset__500_Rows_.csv"
-DESC_PATH      = r"C:\Users\manue\Documents\GraphRag\Code\descriptions.json"
-NEO4J_URI      = "bolt://20.244.29.230:7687"
-NEO4J_USER     = "neo4j"
-NEO4J_PASSWORD = "Rickaustin123@!"  # ← your password
+CSV_PATH       = r"CSV_PATH"
+DESC_PATH      = r"<DESC_PATH>"
+NEO4J_URI      = "<Hosting_platform-uri>"
+NEO4J_USER     = "<Neo4j_username>"
+NEO4J_PASSWORD = "<Password>"  # ← your password
 
 # === CLEAR ENTIRE GRAPH ===
 def clear_graph(tx):
