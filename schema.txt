@@ -1,0 +1,16 @@
+Node labels:
+- Movie: name, genre, mood, release_year
+- Actor: name
+- Director: name
+- Genre: name
+- Platform: name
+- User: name
+- Chunk: name
+
+Relationships:
+- (Actor)-[:ACTED_IN]->(Movie)
+- (Director)-[:DIRECTED]->(Movie)
+- (Movie)-[:HAS_GENRE]->(Genre)
+- (Movie)-[:AVAILABLE_ON]->(Platform)
+- (User)-[:LIKES]->(Movie)
+- (Chunk)-[:DESCRIBES]->(Movie)
